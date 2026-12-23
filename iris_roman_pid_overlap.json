@@ -1,0 +1,37 @@
+{
+  "flywheel_graph_id": "2a1283d1-0b15-488a-84bf-0670285be93c",
+  "parent_direction_node": "7e3a9d07-f7bd-44d1-8ae0-9178915eee4b",
+  "iris_portal": "https://mjsechrest2.github.io/iris-jwst-gallery/",
+  "iris_roman_json": "https://mjsechrest2.github.io/iris-jwst-gallery/roman_plates.json",
+  "total_roman_plates": 586,
+  "flywheel_strong_lens_pid_overlap": {
+    "1020": 171,
+    "1089": 91,
+    "1062": 71,
+    "1061": 51,
+    "1084": 41,
+    "1060": 19,
+    "1023": 5
+  },
+  "abell_3128_skycell_054m53x62y40_matches": [
+    {
+      "plate": "R-113",
+      "name": "Abell 3128 Deep Field: Twin Stars & Sapphire Spiral (Full Skycell \u00b7 PID 1061)",
+      "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
+      "img": "images/roman/roman_asdf_1061_054m53x62y40_full.jpg"
+    },
+    {
+      "plate": "R-114",
+      "name": "Sapphire-Armed Grand Spiral & 12-Point Star (Close-Up \u00b7 PID 1061)",
+      "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
+      "img": "images/roman/roman_asdf_1061_054m53x62y40_sapphire_grand_spiral.jpg"
+    },
+    {
+      "plate": "R-115",
+      "name": "Sapphire & Gold Binary Starburst \u2014 Pinhole-Healed (Close-Up \u00b7 PID 1061)",
+      "source_url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=roman/public/1061/L3/",
+      "img": "images/roman/roman_asdf_1061_054m53x62y40_sapphire_gold_double_star.jpg"
+    }
+  ],
+  "caveat": "Non-photometric arcsinh HDR visual composites built from public NASA/STScI MAST Level-3 products; no synthetic objects or generative AI fill."
+}
